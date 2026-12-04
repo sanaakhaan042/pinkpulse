@@ -1,0 +1,581 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PinkPulse - Find doctors and manage your demo appointments.">
+    <title>PinkPulse | Your Health, Our Priority</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top announcement -->
+    <div class="announcement">
+        Your health matters. Take the first step towards better care.
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <a href="#home" class="logo">
+            <span class="logo-icon">✚</span> PinkPulse
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+
+        <nav id="navigation">
+            <a href="#home">Home</a>
+            <a href="#doctors">Find Doctors</a>
+            <a href="#services">Services</a>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#reviews">Reviews</a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="icon-button" id="themeToggle" aria-label="Toggle theme">🌙</button>
+            <button class="outline-button" id="loginButton">Login</button>
+            <button class="primary-button" id="registerButton">Sign Up</button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Hero -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="eyebrow">CARE THAT COMES FROM THE HEART</span>
+                <h1>Better health begins with <span>the right care.</span></h1>
+                <p>
+                    Find trusted healthcare professionals, explore medical
+                    services and manage your appointments in one simple place.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#doctors" class="primary-button">Explore Doctors →</a>
+                    <a href="#services" class="outline-button">Explore Services</a>
+                </div>
+
+                <div class="hero-trust">
+                    <span>✓ Easy appointment booking</span>
+                    <span>✓ Patient-friendly experience</span>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-circle">
+                    <div class="medical-symbol">✚</div>
+                    <div class="floating-card card-top">
+                        <span>💗</span>
+                        <div>
+                            <strong>Care first</strong>
+                            <small>Your health matters</small>
+                        </div>
+                    </div>
+                    <div class="floating-card card-bottom">
+                        <span>📅</span>
+                        <div>
+                            <strong>Easy booking</strong>
+                            <small>Plan your visit</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick statistics -->
+        <section class="stats-section">
+            <div class="stat-card">
+                <strong>24/7</strong>
+                <span>Website access</span>
+            </div>
+            <div class="stat-card">
+                <strong>Easy</strong>
+                <span>Appointment management</span>
+            </div>
+            <div class="stat-card">
+                <strong>3+</strong>
+                <span>Demo doctor profiles</span>
+            </div>
+            <div class="stat-card">
+                <strong>100%</strong>
+                <span>Patient-friendly design</span>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section class="section about-section" id="about">
+            <div class="section-heading">
+                <span class="eyebrow">ABOUT PINKPULSE</span>
+                <h2>Healthcare made <span>simpler.</span></h2>
+                <p>
+                    PinkPulse is a healthcare website concept designed to
+                    make exploring doctors and managing appointments easier.
+                </p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-box">
+                    <div class="feature-icon">💗</div>
+                    <h3>Patient First</h3>
+                    <p>A simple and comfortable experience for every visitor.</p>
+                </div>
+                <div class="about-box">
+                    <div class="feature-icon">🩺</div>
+                    <h3>Doctor Discovery</h3>
+                    <p>Explore sample doctor profiles by medical specialty.</p>
+                </div>
+                <div class="about-box">
+                    <div class="feature-icon">📅</div>
+                    <h3>Simple Booking</h3>
+                    <p>Select a doctor and save a demo appointment request.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Doctors -->
+        <section class="section doctors-section" id="doctors">
+            <div class="section-heading">
+                <span class="eyebrow">OUR DOCTORS</span>
+                <h2>Meet our <span>specialists.</span></h2>
+                <p>Explore the sample profiles and choose a specialty.</p>
+            </div>
+
+            <div class="doctor-tools">
+                <input type="search" id="doctorSearch"
+                    placeholder="Search doctor or specialty...">
+
+                <select id="specialtyFilter">
+                    <option value="all">All Specialties</option>
+                    <option value="Cardiologist">Cardiology</option>
+                    <option value="Dermatologist">Dermatology</option>
+                    <option value="General Physician">General Medicine</option>
+                    <option value="Pediatrician">Pediatrics</option>
+                    <option value="Dentist">Dentistry</option>
+                </select>
+            </div>
+
+            <div class="doctor-grid" id="doctorGrid">
+
+                <article class="doctor-card" data-name="ananya sharma"
+                    data-specialty="Cardiologist">
+                    <div class="doctor-image doctor-one">👩🏻‍⚕️</div>
+                    <div class="doctor-info">
+                        <span class="availability">● Available for demo booking</span>
+                        <h3>Dr. Ananya Sharma</h3>
+                        <p>Cardiologist</p>
+                        <div class="doctor-meta">⭐ 4.9 <span>•</span> 8 years experience</div>
+                        <button class="primary-button book-doctor"
+                            data-doctor="Dr. Ananya Sharma">Book Appointment</button>
+                    </div>
+                </article>
+
+                <article class="doctor-card" data-name="riya mehta"
+                    data-specialty="Dermatologist">
+                    <div class="doctor-image doctor-two">👩🏽‍⚕️</div>
+                    <div class="doctor-info">
+                        <span class="availability">● Available for demo booking</span>
+                        <h3>Dr. Riya Mehta</h3>
+                        <p>Dermatologist</p>
+                        <div class="doctor-meta">⭐ 4.8 <span>•</span> 6 years experience</div>
+                        <button class="primary-button book-doctor"
+                            data-doctor="Dr. Riya Mehta">Book Appointment</button>
+                    </div>
+                </article>
+
+                <article class="doctor-card" data-name="aarav patel"
+                    data-specialty="General Physician">
+                    <div class="doctor-image doctor-three">👨🏻‍⚕️</div>
+                    <div class="doctor-info">
+                        <span class="availability">● Available for demo booking</span>
+                        <h3>Dr. Aarav Patel</h3>
+                        <p>General Physician</p>
+                        <div class="doctor-meta">⭐ 4.9 <span>•</span> 10 years experience</div>
+                        <button class="primary-button book-doctor"
+                            data-doctor="Dr. Aarav Patel">Book Appointment</button>
+                    </div>
+                </article>
+
+                <article class="doctor-card" data-name="meera joshi"
+                    data-specialty="Pediatrician">
+                    <div class="doctor-image doctor-four">👩🏼‍⚕️</div>
+                    <div class="doctor-info">
+                        <span class="availability">● Available for demo booking</span>
+                        <h3>Dr. Meera Joshi</h3>
+                        <p>Pediatrician</p>
+                        <div class="doctor-meta">⭐ 4.7 <span>•</span> 7 years experience</div>
+                        <button class="primary-button book-doctor"
+                            data-doctor="Dr. Meera Joshi">Book Appointment</button>
+                    </div>
+                </article>
+
+                <article class="doctor-card" data-name="kabir shah"
+                    data-specialty="Dentist">
+                    <div class="doctor-image doctor-five">👨🏽‍⚕️</div>
+                    <div class="doctor-info">
+                        <span class="availability">● Available for demo booking</span>
+                        <h3>Dr. Kabir Shah</h3>
+                        <p>Dentist</p>
+                        <div class="doctor-meta">⭐ 4.8 <span>•</span> 9 years experience</div>
+                        <button class="primary-button book-doctor"
+                            data-doctor="Dr. Kabir Shah">Book Appointment</button>
+                    </div>
+                </article>
+
+            </div>
+            <p class="demo-warning">
+                Demo profiles only. Names, specialties, ratings and experience
+                are illustrative and do not represent verified practitioners.
+            </p>
+        </section>
+
+        <!-- Services -->
+        <section class="section services-section" id="services">
+            <div class="section-heading">
+                <span class="eyebrow">OUR SERVICES</span>
+                <h2>Care for every <span>need.</span></h2>
+                <p>Explore the healthcare categories available in this demo.</p>
+            </div>
+
+            <div class="service-grid">
+                <div class="service-card">
+                    <div class="feature-icon">❤️</div>
+                    <h3>Heart Care</h3>
+                    <p>Explore heart health consultation options.</p>
+                </div>
+                <div class="service-card">
+                    <div class="feature-icon">🧴</div>
+                    <h3>Skin Care</h3>
+                    <p>Explore dermatology consultation options.</p>
+                </div>
+                <div class="service-card">
+                    <div class="feature-icon">🩺</div>
+                    <h3>General Checkup</h3>
+                    <p>Explore routine checkup appointment options.</p>
+                </div>
+                <div class="service-card">
+                    <div class="feature-icon">🧒</div>
+                    <h3>Child Care</h3>
+                    <p>Explore pediatric consultation options.</p>
+                </div>
+                <div class="service-card">
+                    <div class="feature-icon">🦷</div>
+                    <h3>Dental Care</h3>
+                    <p>Explore dental consultation options.</p>
+                </div>
+                <div class="service-card">
+                    <div class="feature-icon">💻</div>
+                    <h3>Online Consultation</h3>
+                    <p>View the demo online consultation option.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking -->
+        <section class="section booking-section" id="appointment">
+            <div class="section-heading">
+                <span class="eyebrow">BOOK AN APPOINTMENT</span>
+                <h2>Your visit, <span>your schedule.</span></h2>
+                <p>Complete this form to create a demo booking on this device.</p>
+            </div>
+
+            <form id="appointmentForm" class="booking-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="patientName">Full Name</label>
+                        <input id="patientName" type="text"
+                            placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="patientEmail">Email Address</label>
+                        <input id="patientEmail" type="email"
+                            placeholder="Enter your email" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="patientPhone">Phone Number</label>
+                        <input id="patientPhone" type="tel"
+                            placeholder="10-digit mobile number"
+                            pattern="[0-9]{10}" maxlength="10" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="bookingDoctor">Select Doctor</label>
+                        <select id="bookingDoctor" required>
+                            <option value="">Choose a doctor</option>
+                            <option>Dr. Ananya Sharma</option>
+                            <option>Dr. Riya Mehta</option>
+                            <option>Dr. Aarav Patel</option>
+                            <option>Dr. Meera Joshi</option>
+                            <option>Dr. Kabir Shah</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="bookingDate">Appointment Date</label>
+                        <input id="bookingDate" type="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="bookingTime">Preferred Time</label>
+                        <select id="bookingTime" required>
+                            <option value="">Select a time</option>
+                            <option>09:00 AM</option>
+                            <option>10:00 AM</option>
+                            <option>11:00 AM</option>
+                            <option>12:00 PM</option>
+                            <option>02:00 PM</option>
+                            <option>03:00 PM</option>
+                            <option>04:00 PM</option>
+                            <option>05:00 PM</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="consultationType">Consultation Type</label>
+                    <select id="consultationType" required>
+                        <option value="">Select consultation type</option>
+                        <option>In-person consultation</option>
+                        <option>Online consultation (demo)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="bookingReason">Message (Optional)</label>
+                    <textarea id="bookingReason"
+                        placeholder="Write a short message"></textarea>
+                </div>
+
+                <button type="submit" class="primary-button full-button">
+                    Confirm Demo Appointment →
+                </button>
+                <p class="form-note">
+                    Do not enter medical records or sensitive health information.
+                    This demo does not contact a doctor or clinic.
+                </p>
+            </form>
+        </section>
+
+        <!-- Dashboard -->
+        <section class="section dashboard-section" id="dashboard">
+            <div class="section-heading">
+                <span class="eyebrow">PATIENT DASHBOARD</span>
+                <h2>Your health <span>space.</span></h2>
+                <p>Manage the demo appointments saved in this browser.</p>
+            </div>
+
+            <div class="dashboard-welcome">
+                <div>
+                    <span class="eyebrow">WELCOME BACK</span>
+                    <h3 id="dashboardGreeting">Hello, Guest! 👋</h3>
+                    <p>Here is an overview of your demo bookings.</p>
+                </div>
+                <button class="outline-button" id="profileButton">My Profile</button>
+            </div>
+
+            <div class="dashboard-stats">
+                <div class="dashboard-stat">
+                    <span>📅</span>
+                    <strong id="totalAppointments">0</strong>
+                    <small>Total Bookings</small>
+                </div>
+                <div class="dashboard-stat">
+                    <span>⏳</span>
+                    <strong id="upcomingAppointments">0</strong>
+                    <small>Upcoming</small>
+                </div>
+                <div class="dashboard-stat">
+                    <span>✓</span>
+                    <strong id="completedAppointments">0</strong>
+                    <small>Past Bookings</small>
+                </div>
+            </div>
+
+            <div class="appointment-list-heading">
+                <h3>My Appointments</h3>
+                <button class="text-button" id="clearBookings">Clear All</button>
+            </div>
+
+            <div id="appointmentList" class="appointment-list">
+                <div class="empty-state">
+                    <span>📅</span>
+                    <h3>No appointments yet</h3>
+                    <p>Your demo bookings will appear here.</p>
+                    <a href="#appointment" class="text-button">Book an appointment →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews -->
+        <section class="section reviews-section" id="reviews">
+            <div class="section-heading">
+                <span class="eyebrow">PATIENT STORIES</span>
+                <h2>Kind words, <span>caring hearts.</span></h2>
+                <p>Sample testimonials and demo feedback.</p>
+            </div>
+
+            <div class="review-grid" id="reviewGrid">
+                <article class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"The website is easy to navigate and the booking layout is simple."</p>
+                    <strong>Priya S.</strong>
+                    <small>Demo testimonial</small>
+                </article>
+                <article class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"I like how the doctor profiles and appointment form are organised."</p>
+                    <strong>Rahul M.</strong>
+                    <small>Demo testimonial</small>
+                </article>
+                <article class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"A clean and welcoming healthcare website experience."</p>
+                    <strong>Neha K.</strong>
+                    <small>Demo testimonial</small>
+                </article>
+            </div>
+
+            <form id="reviewForm" class="review-form">
+                <h3>Leave a demo review</h3>
+                <input type="text" id="reviewName" placeholder="Your name" required>
+                <select id="reviewRating" required>
+                    <option value="5">★★★★★ - Excellent</option>
+                    <option value="4">★★★★ - Very good</option>
+                    <option value="3">★★★ - Good</option>
+                    <option value="2">★★ - Fair</option>
+                    <option value="1">★ - Needs improvement</option>
+                </select>
+                <textarea id="reviewText" placeholder="Write your feedback" required></textarea>
+                <button class="primary-button" type="submit">Submit Review</button>
+            </form>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section faq-section" id="faq">
+            <div class="section-heading">
+                <span class="eyebrow">HELP CENTRE</span>
+                <h2>Frequently asked <span>questions.</span></h2>
+            </div>
+
+            <div class="faq-list">
+                <details>
+                    <summary>How can I book an appointment?</summary>
+                    <p>Choose a doctor, select a date and time, fill in the form and submit it.</p>
+                </details>
+                <details>
+                    <summary>Where can I see my bookings?</summary>
+                    <p>Your demo bookings appear in the Patient Dashboard on the same browser.</p>
+                </details>
+                <details>
+                    <summary>Can I use PinkPulse on my mobile?</summary>
+                    <p>Yes. This website is designed to adapt to mobile, tablet and desktop screens.</p>
+                </details>
+                <details>
+                    <summary>Are the doctors real and verified?</summary>
+                    <p>No. The doctor profiles are illustrative sample content for this website project.</p>
+                </details>
+                <details>
+                    <summary>Does this website send appointments to a clinic?</summary>
+                    <p>No. This front-end demonstration saves data only in your browser.</p>
+                </details>
+            </div>
+        </section>
+
+        <!-- Emergency information -->
+        <section class="emergency-section">
+            <div>
+                <span class="eyebrow">NEED URGENT HELP?</span>
+                <h2>Medical emergency?</h2>
+                <p>For an emergency in India, call the national emergency number.</p>
+            </div>
+            <a href="tel:112" class="emergency-button">Call 112</a>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-grid">
+            <div>
+                <a href="#home" class="logo footer-logo">✚ PinkPulse</a>
+                <p>Your Health, Our Priority.</p>
+                <p>A healthcare website demonstration project.</p>
+            </div>
+            <div>
+                <h3>Quick Links</h3>
+                <a href="#about">About Us</a>
+                <a href="#doctors">Find Doctors</a>
+                <a href="#services">Services</a>
+                <a href="#appointment">Appointments</a>
+            </div>
+            <div>
+                <h3>Explore</h3>
+                <a href="#dashboard">Patient Dashboard</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#faq">FAQs</a>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p>Email: hello@pinkpulse.example</p>
+                <p>Location: Mumbai, India</p>
+                <p>Replace these sample details before publication.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2026 PinkPulse. Demo website. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- Login / Registration Modal -->
+    <div class="modal" id="authModal">
+        <div class="modal-content">
+            <button class="modal-close" data-close="authModal">×</button>
+            <span class="eyebrow">PINKPULSE ACCOUNT</span>
+            <h2 id="authTitle">Welcome Back!</h2>
+            <p id="authDescription">Sign in to your demo profile.</p>
+
+            <form id="authForm">
+                <div class="form-group" id="authNameGroup" hidden>
+                    <label for="authName">Full Name</label>
+                    <input type="text" id="authName" placeholder="Your name">
+                </div>
+                <div class="form-group">
+                    <label for="authEmail">Email</label>
+                    <input type="email" id="authEmail" placeholder="Your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="authPassword">Password</label>
+                    <input type="password" id="authPassword"
+                        placeholder="Enter password" minlength="6" required>
+                </div>
+                <button class="primary-button full-button" type="submit" id="authSubmit">
+                    Login
+                </button>
+            </form>
+            <p class="auth-switch" id="authSwitch">
+                New here? <button class="text-button" id="switchAuth">Create an account</button>
+            </p>
+            <p class="form-note">Demo only. No real account or secure authentication is created.
+                Passwords are not saved.</p>
+        </div>
+    </div>
+
+    <!-- Profile Modal -->
+    <div class="modal" id="profileModal">
+        <div class="modal-content">
+            <button class="modal-close" data-close="profileModal">×</button>
+            <span class="eyebrow">YOUR PROFILE</span>
+            <h2>My Profile</h2>
+            <div id="profileDetails"></div>
+            <button class="outline-button full-button" id="logoutButton">Log Out</button>
+        </div>
+    </div>
+
+    <!-- Notification -->
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
